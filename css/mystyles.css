@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header section */
+.header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+/* Main content block */
+.main {
+  background-color: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  font-family: Georgia, serif;
+
+}
+
+.pictures {
+  background-color: #eaeaea;
+  margin: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+.pictures img {
+  width: 200px;
+  margin: 10px;
+  border-radius: 8px;
+}
+
+/* YouTube video section */
+.video {
+  background-color: #ffffff;
+  margin: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+.video h2 {
+  font-family: Verdana, sans-serif;
+  color: #2c3e50;
+}
+
+.video iframe {
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+}
